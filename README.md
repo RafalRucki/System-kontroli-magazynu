@@ -50,7 +50,7 @@ kilogramy) robi się w pamięci albo na kartce.
 
 ## Automatyzacja: 3 widoki jednym kliknięciem
 
-`Przelicznik_magazynu_demo.xlsm` ma na arkuszu `Przelicznik` cztery gotowe przyciski (Form Control),
+`System_prognozowania zapotrzebowania.xlsm` ma na arkuszu `Przelicznik` cztery gotowe przyciski (Form Control),
 każdy już podpięty pod swoje makro — wystarczy przy pierwszym otwarciu włączyć makra (Excel zapyta
 o to sam) i kliknąć:
 
